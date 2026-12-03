@@ -1,13 +1,13 @@
-## Contributions are paused for now
+## A note on contributions
 
-I publish my work as open source and intend to keep doing so. For the time being, my repositories do not accept pull requests from outside their maintainers.
+Thank you for your interest in my projects, and for your time. They are open source, and they will stay open source.
 
-**Why.** I maintain these projects with the help of AI agents. Text written by unknown parties, such as a pull request or a comment, can carry instructions aimed at those agents. There is no reliable defence against that yet, so I keep outside text away from them.
+I have decided not to accept pull requests from outside each project's maintainers. I maintain these projects with the help of AI agents, and text from people I do not know can carry instructions aimed at them. People depend on this code. I will not put them in danger, so I have taken an extreme measure: nothing from outside reaches the agents until I have read it myself. The decision is mine, and it is not a judgment on anyone's work.
 
-**What still works.**
+What I welcome:
 
-- **Bug reports** are welcome as issues. I read each one myself before anything else happens.
-- **Security problems** should be reported privately, through the "Report a vulnerability" button on the repository's Security tab.
-- **Forks** are welcome. The licenses have not changed.
+- **Bug reports**, as issues. Steps to reproduce the problem help most. See the [contributing guide](https://github.com/xiam/.github/blob/main/CONTRIBUTING.md).
+- **Security reports**, sent privately from the repository's Security tab.
+- **Forks.** The licenses have not changed.
 
-I will revisit this when the tooling can be trusted. Thank you for understanding.
+I will revisit this decision when there is a better solution. Until then, it stands. Thank you for understanding.
