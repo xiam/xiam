@@ -1,8 +1,8 @@
 ## A note on contributions
 
-Thank you for your interest in my projects, and for your time. They are open source, and they will stay open source.
+Thank you for your interest in my open source projects.
 
-I have decided not to accept pull requests from outside each project's maintainers. I maintain these projects with the help of AI agents, and text from people I do not know can carry instructions aimed at them. People depend on this code. I will not put them in danger, so I have taken an extreme measure: nothing from outside reaches the agents until I have read it myself. The decision is mine, and it is not a judgment on anyone's work.
+I have decided not to accept pull requests from outside each project's maintainers. I maintain these projects with the help of AI agents, and any text or code in a pull request might carry harmful instructions. I can no longer review every pull request myself. So, to protect the people who rely on my code, I have taken an extreme measure: nothing from outside reaches the agents until I have read it myself. The decision is mine, and it is not a judgment on anyone's work.
 
 What I welcome:
 
