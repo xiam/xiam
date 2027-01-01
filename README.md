@@ -1,13 +1,20 @@
+# Hi, I'm José Carlos (@xiam)
+
+I build open-source software — ranging from parsers and developer tools to web services and small experiments.
+
+You can find notes and experiments on [maquinista.dev](https://maquinista.dev) and more about me on [xiam.dev](https://xiam.dev).
+
 ## A note on contributions
 
-Thank you for your interest in my open source projects.
+Everything here is open source, and forks are always welcome.
 
-I have decided not to accept pull requests from outside each project's maintainers. I maintain these projects with the help of AI agents, and any text or code in a pull request might carry harmful instructions. I can no longer review every pull request myself. So, to protect the people who rely on my code, I have taken an extreme measure: nothing from outside reaches the agents until I have read it myself. The decision is mine, and it is not a judgment on anyone's work.
+Because I build and maintain these repositories alongside coding agents, I'm temporarily pausing external pull requests. Keeping untrusted patches out of automated agent context is the simplest way to keep the code and releases safe for everyone who uses them. I'll revisit this as better safeguards become available.
 
-What I welcome:
+Your feedback still helps directly:
 
-- **Bug reports**, as issues. Steps to reproduce the problem help most. See the [contributing guide](https://github.com/xiam/.github/blob/main/CONTRIBUTING.md).
-- **Security reports**, sent privately from the repository's Security tab.
-- **Forks.** The licenses have not changed.
+- **Bug reports and ideas:** open an issue describing what happened or what you'd like to see. A clear reproduction helps more than a patch. See the [contributing guide](https://github.com/xiam/.github/blob/main/CONTRIBUTING.md).
+- **Security reports:** use "Report a vulnerability" on the repository's Security tab.
 
-I will revisit this decision when there is a better solution. Until then, it stands. Thank you for understanding.
+## Supporting my work
+
+If any of these projects save you time, you can support my work through [GitHub Sponsors](https://github.com/sponsors/xiam).
